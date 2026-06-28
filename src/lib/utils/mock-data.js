@@ -514,19 +514,19 @@ export function getMockDecision(companyName, ticker, selectedSegments, devilsAdv
   // DYNAMIC FALLBACK FOR ANY OTHER COMPANY (e.g., BOAT, Morgan Stanley, Nike, etc.)
   const cName = companyName || ticker || "Target Enterprise";
   return {
-    summary: `${cName} represents a balanced investment opportunity, rated as an INVEST. The company demonstrates solid fundamental execution, healthy balance sheet cash conversion, and a defensible market position. While macro headwinds and competition require monitoring, core operational strengths support a positive long-term outlook.`,
-    verdict: "INVEST",
-    compositeScore: 7.20,
-    confidenceLevel: "High",
+    summary: `${cName} is rated as a HOLD. While the company demonstrates stable operational metrics and a defensible core customer base, ongoing market competition, cost pressures, and macro uncertainties warrant a cautious watchlist stance rather than an immediate buy recommendation.`,
+    verdict: "HOLD",
+    compositeScore: 6.85,
+    confidenceLevel: "Medium",
     pillarScores: {
-      management: { score: 8, reason: `Experienced executive team at ${cName} with clear governance structures and operational alignment [1].` },
-      financials: { score: 7, reason: "Solid YoY revenue growth (~15%), clean FCF conversion, and conservative debt leverage [2]." },
-      competitors: { score: 7, reason: "Defensible top-3 market share position backed by brand trust and client retention [3]." },
-      customers: { score: 8, reason: "Large total addressable market ($85B) with low customer concentration risk [4]." },
-      supplyChain: { score: 6, reason: "Multi-sourced vendor logistics network, though exposed to global freight inflation [5]." },
-      industry: { score: 7, reason: "Favorable long-term secular growth tailwinds (6-8% CAGR) supporting strategic expansion." }
+      management: { score: 7, reason: `Experienced executive team at ${cName} maintaining operational stability [1].` },
+      financials: { score: 7, reason: "Solid YoY revenue growth (~15%), clean FCF conversion, but operating margins face cost pressures [2]." },
+      competitors: { score: 6, reason: "Defensible market position, but facing aggressive price competition from industry rivals [3]." },
+      customers: { score: 7, reason: "Large addressable market ($85B) with moderate customer retention rates [4]." },
+      supplyChain: { score: 6, reason: "Multi-sourced vendor logistics network exposed to regional transportation cost volatility [5]." },
+      industry: { score: 7, reason: "Favorable long-term secular growth tailwinds (6-8% CAGR) offset by tightening regulatory oversight." }
     },
-    bearCaseRebuttal: `Addressing the Devil's Advocate's concern ("${keyQuestion}"): ${cName}'s disciplined capital management and high customer retention rates provide a strong buffer against potential economic deceleration. Operational diversification across markets mitigates localized sector downturns.`,
+    bearCaseRebuttal: `Addressing the Devil's Advocate's concern ("${keyQuestion}"): The HOLD rating directly reflects these operational and valuation risks. Until ${cName} demonstrates accelerated margin expansion and clearer competitive differentiation, maintaining a neutral position is prudent.`,
     groundingCheck: { groundingScore: 100, unverifiedClaims: [] }
   };
 }

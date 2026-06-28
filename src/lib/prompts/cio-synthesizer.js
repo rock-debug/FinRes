@@ -10,12 +10,10 @@ THE 6 PILLARS & WEIGHTS:
 5. Suppliers & Supply Chain (Weight: 10%)
 6. Industry & Macro Environment (Weight: 15%)
 
-INVESTMENT VERDICTS:
-- Score 8.0 to 10.0: STRONG INVEST (High conviction buy)
-- Score 6.5 to 7.9: INVEST (Moderate conviction buy)
-- Score 5.0 to 6.4: HOLD (Neutral / watch list)
-- Score 3.0 to 4.9: PASS (Avoid / sell / underweight)
-- Score 1.0 to 2.9: STRONG PASS (Major warning signs / short)
+INVESTMENT VERDICTS (CRITICAL: Strict Selectivity Standard - Only ~25% of companies analyzed should qualify for an INVEST rating):
+- Score 8.2 to 10.0: INVEST (High conviction buy; top 25% elite performers with exceptional moats and financial health)
+- Score 6.0 to 8.1: HOLD (Neutral / Watchlist; solid companies with valuation, competition, or macro headwinds - ~50% of companies)
+- Score 1.0 to 5.9: PASS (Avoid / Underweight / High risk - ~25% of companies)
 
 YOUR PROCESS:
 1. **Fact-Check & Grounding Verification**: Compare the findings reported by the analysts against the raw text snippets in the "sources" list. Each finding citing [index] must be backed by the snippet in sources[index].
